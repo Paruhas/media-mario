@@ -25,9 +25,20 @@ A fan-made Thai & English `LangPackageTableCnData.bytes` localization mod for **
 ### 🛠️ Installation (PC Client)
 1. Download your preferred language file from the links above.
    - If using **Thai**, rename the downloaded `_th.bytes` file to `LangPackageTableCnData.bytes`.
-2. Open your GF2/GFL2 CN PC client directory and locate the existing `LangPackageTableCnData.bytes` file.
+2. Open your GF2/GFL2 CN PC client directory and locate `LangPackageTableCnData.bytes` at:
+   ```text
+   📂 bilibili Game
+   └─ 📂 GF2_Exilium
+       └─ 📂 Games
+           └─ 📂 GF2_Exilium_Data
+               └─ 📂 LocalCache
+                   └─ 📂 Data
+                       └─ 📂 Table
+                           └─ 📄 LangPackageTableCnData.bytes
+   ```
+   - *Note:* If you use the Official CN launcher instead of Bilibili, the root folder name may differ—look for `GF2_Exilium_Data\LocalCache\Data\Table\LangPackageTableCnData.bytes`.
 3. **Back up** the original `LangPackageTableCnData.bytes` file somewhere safe before replacing it.
-4. Copy the downloaded `LangPackageTableCnData.bytes` into that folder and overwrite the original file.
+4. Copy the downloaded `LangPackageTableCnData.bytes` into the `Table` folder above and overwrite the original file.
 
 ### 🐛 Report Translation Issues
 If you encounter any mistranslated text, missing lines, or display bugs, please report them on the [Issues](https://github.com/Paruhas/media-mario/issues) page (including the language `EN`/`TH` and a screenshot or exact text helps a lot).
@@ -55,9 +66,20 @@ If you encounter any mistranslated text, missing lines, or display bugs, please 
 ### 🛠️ วิธีติดตั้ง (PC Client)
 1. ดาวน์โหลดไฟล์ภาษาที่ต้องการจากลิงก์ด้านบน
    - หากใช้**ภาษาไทย** ให้เปลี่ยนชื่อไฟล์ `_th.bytes` ที่โหลดมาเป็น `LangPackageTableCnData.bytes`
-2. เปิดโฟลเดอร์ตัวเกม GF2/GFL2 เซิร์ฟเวอร์จีน (PC) แล้วค้นหาตำแหน่งของไฟล์ `LangPackageTableCnData.bytes` ตัวเดิม
+2. เปิดโฟลเดอร์ตัวเกม GF2/GFL2 เซิร์ฟเวอร์จีน (PC) แล้วเข้าไปยังตำแหน่งของไฟล์ `LangPackageTableCnData.bytes`:
+   ```text
+   📂 bilibili Game
+   └─ 📂 GF2_Exilium
+       └─ 📂 Games
+           └─ 📂 GF2_Exilium_Data
+               └─ 📂 LocalCache
+                   └─ 📂 Data
+                       └─ 📂 Table
+                           └─ 📄 LangPackageTableCnData.bytes
+   ```
+   - *หมายเหตุ:* หากใช้ Official CN Launcher (ไม่ใช่ Bilibili) ชื่อโฟลเดอร์เริ่มต้นอาจต่างออกไป ให้ดูตั้งแต่ `GF2_Exilium_Data\LocalCache\Data\Table\LangPackageTableCnData.bytes` เป็นหลัก
 3. **สำรองไฟล์ต้นฉบับ (Backup)** เก็บไว้ในที่ปลอดภัยก่อนทุกครั้ง
-4. นำไฟล์ `LangPackageTableCnData.bytes` ที่ดาวน์โหลดมาไปวางทับไฟล์เดิม
+4. นำไฟล์ `LangPackageTableCnData.bytes` ที่ดาวน์โหลดมาไปวางทับไฟล์เดิมในโฟลเดอร์ `Table`
 
 ### 🐛 แจ้งปัญหาการแปล
 หากพบคำแปลผิดเพี้ยน ข้อความตกหล่น หรือบั๊กการแสดงผล สามารถแจ้งได้ที่หน้า [Issues](https://github.com/Paruhas/media-mario/issues) (หากระบุภาษา `EN`/`TH` พร้อมภาพหน้าจอหรือข้อความที่พบจะช่วยให้แก้ไขได้เร็วขึ้นครับ)
